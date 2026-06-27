@@ -1,0 +1,35 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>BAM Remember</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>?? BAM Remember</h1>
+  <button id="modeToggle">?? / ??</button>
+</header>
+
+<div class="container">
+
+  <div class="tools">
+    <button onclick="addEmoji()">?? ??????</button>
+    <button onclick="addImage()">??? ????</button>
+  </div>
+
+  <textarea id="note" maxlength="6000" placeholder="???? ??????? ???... (1000 ???? ??? ????)"></textarea>
+  <div id="wordCount">0 / 1000 ????</div>
+
+  <button id="save">?? ??? ??????</button>
+
+  <h2>?? ???????</h2>
+  <div id="notesList"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
